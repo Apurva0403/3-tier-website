@@ -38,7 +38,7 @@ code {
 
 .funds p {
   font-size: 0.8rem;
-  color: rgb(179, 179, 179);
+  color: rgb(231, 209, 209);
   margin-right: 8px;
 }
 
@@ -46,17 +46,17 @@ code {
   text-decoration: none;
   padding: 10px 20px;
   border-radius: 2px;
-  color: #fff;
+  color: #fceaea;
   margin-right: 2px;
   margin-left: 2px;
 }
 
 .btn-green {
-  background: #4caf50;
+  background: #53c257;
 }
 
 .btn-blue {
-  background: #4184f3;
+  background: #5192fa;
 }
 
 .row {
@@ -114,11 +114,11 @@ code {
 
 .imp {
   font-size: 1.5rem;
-  color: #313131;
+  color: #3f3f3f;
 }
 
 .colored {
-  color: #4184f3;
+  color: #5a8ddf;
 }
 
 .table hr {
